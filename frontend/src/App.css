@@ -1,0 +1,203 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #0f1419;
+  color: #e6edf3;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #1f2a37;
+  flex-shrink: 0;
+}
+
+.toolbar__brand {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-right: 8px;
+}
+
+.toolbar__hint {
+  margin-left: auto;
+  font-size: 12px;
+  color: #7d8a9c;
+}
+
+.input {
+  background: #151c26;
+  border: 1px solid #2a3544;
+  border-radius: 6px;
+  color: #e6edf3;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+.input.path {
+  flex: 1;
+  min-width: 200px;
+}
+
+.btn {
+  background: #1e2936;
+  border: 1px solid #334155;
+  color: #e6edf3;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  background: #263041;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn.primary {
+  background: #2563eb;
+  border-color: #3b82f6;
+}
+
+.btn.primary:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.banner {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.banner.error {
+  background: #3f1d25;
+  color: #fda4af;
+  border-bottom: 1px solid #7f1d1d;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.canvas-wrap {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+}
+
+.canvas-wrap .react-flow {
+  background: #0f1419;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #9fb0c3;
+  gap: 6px;
+}
+
+.muted {
+  color: #7d8a9c;
+  font-size: 13px;
+}
+
+.side {
+  width: 300px;
+  flex-shrink: 0;
+  border-left: 1px solid #1f2a37;
+  padding: 14px;
+  overflow: auto;
+  background: #111820;
+}
+
+.side__title {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.detail {
+  margin: 0;
+  font-size: 13px;
+}
+
+.detail dt {
+  color: #7d8a9c;
+  margin-top: 10px;
+}
+
+.detail dt:first-child {
+  margin-top: 0;
+}
+
+.detail dd {
+  margin: 4px 0 0;
+  word-break: break-all;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+}
+
+.commit-node {
+  padding: 8px 10px;
+  font-size: 12px;
+  line-height: 1.35;
+  box-sizing: border-box;
+  height: 100%;
+  border-radius: 6px;
+  border: 1px solid #2a3544;
+  background: linear-gradient(180deg, #1a2330 0%, #141c27 100%);
+}
+
+.commit-node__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.commit-node__hash {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  color: #7dd3fc;
+  font-weight: 600;
+}
+
+.commit-node__refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.commit-node__ref {
+  background: #312e81;
+  color: #c7d2fe;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 11px;
+}
+
+.commit-node__subject {
+  margin-top: 4px;
+  color: #e6edf3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.commit-node__meta {
+  margin-top: 4px;
+  color: #7d8a9c;
+  font-size: 11px;
+}
